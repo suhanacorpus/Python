@@ -20,5 +20,6 @@ print(stg[2:6:3])
 # 3             (skip by 3)
 print(stg[::2])
 
+print("String Slicing Process ")
 
 
